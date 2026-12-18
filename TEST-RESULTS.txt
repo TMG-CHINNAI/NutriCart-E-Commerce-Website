@@ -1,0 +1,25 @@
+NutriCart 1.1.0 — Vercel-compatible localStorage edition
+
+Verified with Node.js tooling and Chromium against a plain static HTTP server
+serving dist/ (no Vite middleware, Node API or database).
+
+PASS: npm ci using the included package-lock.json.
+PASS: Vite production build and standalone HTML generation.
+PASS: Home catalogue and local product images load.
+PASS: Guest cart and checkout redirect; registration and customer login.
+PASS: Demo order creation and customer history.
+PASS: Wrong admin password rejected; valid admin login.
+PASS: Admin product add, edit and delete.
+PASS: Admin can see local customer and order records.
+PASS: Admin status update reflected in customer tab with same origin/profile.
+PASS: Records persist after reload and re-login; logout works.
+PASS: Separate browser profile cannot see another profile's customer/order data.
+PASS: Zero /api/ network requests and zero JavaScript page errors in static flow.
+PASS: Standalone HTML admin login.
+
+The Vercel configuration is included, but an actual Vercel account deployment
+was not performed. Use the README deployment steps. All tests used fictional
+data in isolated browser contexts; no personal records are shipped.
+
+Limitations: demo-only browser-side role checks, public demo credentials,
+no real payments, browser-local storage, no cross-device data sharing.

@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.vercel/
+store.json
+store.json.tmp
+.env
+.env.*
